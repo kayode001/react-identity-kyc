@@ -43,7 +43,7 @@ const useIdentityPayKYC = (props:Props) => {
 
   useEffect(() => {
     if (scriptError) {
-      throw new Error('Could not load identitypay KYC script')
+      throw new Error(`Could not load identitypass KYC script: ${scriptError}`)
     }
   }, [scriptError])
 
